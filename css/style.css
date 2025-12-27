@@ -1,0 +1,44 @@
+body {
+  background-color: rgba(218, 154, 36, 0.1);
+}
+
+.item {
+  height: 100%;
+  cursor: pointer;
+}
+.layer {
+  bottom: 20px;
+  width: 80%;
+  left: 10%;
+  margin: auto;
+}
+.lightBoxContainer {
+  background-color: rgba(238, 231, 231, 0.699);
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.lightBox {
+  width: 500px;
+  height: 100%;
+  background-image: url(../img/61nV++w2hHL._AC_SL1000__.jpg);
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  padding-inline: 20px;
+}
+.lightBox i {
+  font-size: 27px;
+  color: black;
+  cursor: pointer;
+}
+.lightBox #close {
+  top: 10px;
+  position: absolute;
+  right: 10px;
+}
